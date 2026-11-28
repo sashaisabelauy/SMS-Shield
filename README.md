@@ -75,3 +75,9 @@ This repository contains the partially working prototype developed for the Intel
 ## Disclaimer
 
 SMS Shield is an academic prototype for SMS spam screening. Its predictions and probability scores are model estimates and should not be treated as confirmation that a message is fraudulent or safe.
+
+## Demonstration Video
+
+The recorded demonstration shows the current partially working SMS Shield prototype, including message input, spam classification, predicted spam probability, and rule-based indicators.
+
+[Watch the SMS Shield Demo] https://drive.google.com/file/d/1rxjWtqRja_IvuEJg9o_4edeKKhzWMGy0/view?usp=sharing

@@ -45,19 +45,19 @@ The dataset provides the labels used for model development. It does not contain 
 
 The class-weighted Logistic Regression model achieved the following results on the held-out test dataset:
 
-| Evaluation Metric | Result |
-|---|---:|
-| Accuracy | 97.39% |
-| SPAM Precision | 88% |
-| SPAM Recall | 92% |
-| SPAM F1-Score | 90% |
+| **Evaluation Metric** | **Result** |
+| --------------------- | ---------- |
+| Accuracy              | 97.39%     |
+| SPAM Precision        | 88%        |
+| SPAM Recall           | 92%        |
+| SPAM F1-Score         | 90%        |
 
 ### Confusion Matrix
 
-| Actual / Predicted | HAM | SPAM |
-|---|---:|---:|
-| HAM | 887 | 16 |
-| SPAM | 11 | 120 |
+| **Actual / Predicted** | **HAM** | **SPAM** |
+| ---------------------- | ------- | -------- |
+| HAM                    | 887     | 16       |
+| SPAM                   | 11      | 120      |
 
 The model correctly classified 887 HAM messages and 120 SPAM messages. It also produced 16 false positives and 11 false negatives on the held-out test dataset.
 
@@ -81,7 +81,7 @@ Make sure Python is installed on your computer.
 
 ### 2. Download or Clone the Repository
 
-Download the repository or clone it using:
+Clone the repository using:
 
 ```bash
 git clone https://github.com/sashaisabelauy/SMS-Shield.git

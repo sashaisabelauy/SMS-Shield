@@ -294,7 +294,7 @@ The recorded demonstration presents the SMS Shield prototype, including:
 - Screening profile generation.
 - Interpretation of screening results.
 
-[Watch the SMS Shield Demonstration Video](https://drive.google.com/file/d/1rxjWtqRja_IvuEJg9o_4edeKKhzWMGy0/view?usp=sharing)
+[Watch the SMS Shield Demonstration Video](https://drive.google.com/file/d/1ijKtekvf5BqzqD8167chTpS2JeFPel1_/view?usp=sharing)
 
 ## 15. Source Code and Project Access
 
